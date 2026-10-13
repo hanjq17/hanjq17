@@ -2,7 +2,7 @@
 
 ![](https://komarev.com/ghpvc/?username=hanjq17&color=blue)
 
-I am a third-year PhD student of Computer Science at Stanford University.
+I am a fourth-year PhD student of Computer Science at Stanford University.
 
 - I design generative models.
 
