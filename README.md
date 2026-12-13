@@ -7,5 +7,3 @@ I am a fourth-year PhD student of Computer Science at Stanford University.
 - I design generative models.
 
 - Find my recent works and publications on [my website](https://hanjq17.github.io/)!
-
-I am open to research collaborations! Feel free to contact me at alexhan99max@gmail.com!
